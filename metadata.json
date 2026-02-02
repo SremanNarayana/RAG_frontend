@@ -1,0 +1,6 @@
+
+{
+  "name": "Minimalist RAG Assistant",
+  "description": "A streamlined document analysis tool that allows users to upload PDF or text files and perform queries using the Gemini 3 Flash model for intelligent insights.",
+  "requestFramePermissions": []
+}
